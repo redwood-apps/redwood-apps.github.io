@@ -31,6 +31,33 @@
   }
 }
 
+/* Палитра приложения Elara (фирменная тема «Ежевика»). */
+:root[data-app="elara"] {
+  --paper: #F4F3EE;
+  --surface: #FFFFFF;
+  --ink: #191426;
+  --ink-soft: #4F4861;
+  --muted: #716A80;
+  --line: #E6E3EC;
+  --accent: #563B8C;
+  --on-hero: #FFFFFF;
+  --hero: linear-gradient(180deg, #6E50AD, #422A72);
+  --tile: linear-gradient(180deg, #6E50AD, #422A72);
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-app="elara"] {
+    --paper: #0D0B14;
+    --surface: #191625;
+    --ink: #F5F3FA;
+    --ink-soft: #B2ABC2;
+    --muted: #9089A3;
+    --line: #2B273D;
+    --accent: #8B6EE0;
+    --on-hero: #F5F3FA;
+    --hero: #0D0B14;
+  }
+}
+
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
